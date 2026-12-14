@@ -1,0 +1,899 @@
+[
+  {
+    "id": "motion-design",
+    "name": "动态视觉设计",
+    "icon": "Film",
+    "color": "blue",
+    "description": "从文字叙事和分镜剧本入门，再为影片做角色、场景与道具的概念设计。",
+    "term": "试点 · 以课堂通知为准",
+    "sample": false,
+    "canGenerate": true,
+    "status": "pending",
+    "assignment": "文生图：快速生成概念设计",
+    "format": "docx",
+    "lesson": "用可拍摄的细节表现故事，再用镜头节奏和统一的视觉设定延续叙事。",
+    "requirements": "围绕一个影片主题制作概念图，并说明画面如何作为分镜、美术与拍摄参考。Demo 以角色、场景、道具各一张展示，配统一风格词、逐图提示词和用途说明，打包成 Word。",
+    "steps": "先写一句影片主题，确定主色、强调色和主光方向。再用同一组词写三张图的提示词，检查缩略图是否像同一部影片。",
+    "reference": "小红书：电影美术概念图 · 角色场景道具 · 统一视觉风格 · 影片色彩脚本",
+    "source": "根据项目发起人整理的《动态视觉设计》试点资料编写",
+    "share": true,
+    "history": [],
+    "version": 6,
+    "published": "2026-12-14",
+    "stages": [
+      {
+        "id": "stage-1",
+        "period": "课时 1",
+        "title": "故事的讲述与展示",
+        "lesson": "讲述直接概括发生了什么，展示通过动作、道具、环境和声音让读者自行判断。",
+        "source": "动态视觉设计 · 作业一整理稿",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "文本对照练习：讲述与展示",
+            "outcomeType": "两段对照文字",
+            "format": "docx",
+            "requirements": "围绕同一个日常事件写两段文字。讲述版概括人物与经过，展示版用具体动作和环境细节表现同一件事。",
+            "steps": "先写一句情节梗概，再挑三个能拍到的细节重写。检查两版是否讲的是同一件事。",
+            "reference": "课后稿原创示例。讲述版写「店员等了很久」。展示版写「他把柜台上的三枚硬币排齐，又一次抬头看向门口」。",
+            "source": "动态视觉设计 · 作业一整理稿",
+            "status": "verified",
+            "share": true,
+            "canGenerate": false,
+            "history": []
+          }
+        ]
+      },
+      {
+        "id": "stage-2",
+        "period": "课时 2",
+        "title": "食堂主题分镜剧本",
+        "lesson": "用光线、人流和重复动作表现时间变化。让关键道具在镜头之间建立衔接。",
+        "source": "动态视觉设计 · 作业二整理稿",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "短篇动态视觉剧本（食堂主题）",
+            "outcomeType": "短篇分镜剧本",
+            "format": "docx",
+            "requirements": "故事发生在周二下课后至周五上课前，场景限定在学校食堂。写清故事内核，并为光影变化、转镜或图形化动态留出空间。",
+            "steps": "先写一句人物想完成什么，再用三次在同一窗口发生的动作安排开头、变化与结尾。",
+            "reference": "课后稿原创示例。周二，主角在食堂窗口落下一只自带杯套。周三通过反射认出杯套，周五归还时才发现杯套被同学用来标记无糖饮品。",
+            "source": "动态视觉设计 · 作业二整理稿",
+            "status": "verified",
+            "share": true,
+            "canGenerate": false,
+            "history": []
+          }
+        ]
+      },
+      {
+        "id": "stage-3",
+        "period": "课时 3",
+        "title": "文生图：快速生成概念设计",
+        "lesson": "先写清用途和主体，再拆分构图、材质、光影和画面约束。同一项目的角色、场景和道具应共享视觉基调。",
+        "source": "动态视觉设计 · AI 辅助视觉叙事整理稿",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "影片前期概念设计图与提示词拆解",
+            "outcomeType": "概念图与提示词说明",
+            "format": "docx",
+            "requirements": "提交可编辑 Word，包含概念图、完整提示词、提示词结构拆解和可核对的生成参数。图像要讲清角色、场景与道具关系，避免文字、标识和水印。",
+            "steps": "先写一句影片主题和一个画面目标，再选一组统一色彩、光源和材质；用这组词分别写三张图的提示词。",
+            "reference": "站内「海边信号站」展示角色、场景与道具三张图的组织方式。4:3 比例用于本站示范，具体提交按本学期课堂通知核对。",
+            "generationNote": "同一主题的角色、场景、道具各一张，保留统一光影、色彩和材质。",
+            "source": "动态视觉设计 · AI 辅助视觉叙事整理稿",
+            "status": "verified",
+            "share": true,
+            "canGenerate": true,
+            "history": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "design-basics",
+    "name": "设计基础",
+    "icon": "Shapes",
+    "color": "lilac",
+    "description": "从基础形态出发，练习抽象与视觉组织。",
+    "term": "示例学期",
+    "sample": true,
+    "canGenerate": false,
+    "status": "example",
+    "assignment": "日常物的形态提炼",
+    "lesson": "选一件常见物品，提取轮廓、几何结构和关键辨识点。轮廓做减法时，每次只改变一个变量。",
+    "requirements": "完成一页形态提炼过程图，包含原物观察、三个简化阶段和最终图形。",
+    "format": "PNG",
+    "steps": "先拍一张正视图，再用黑白剪影比较哪些信息必须保留。",
+    "reference": "小红书：几何图形归纳 · 日常物抽象",
+    "source": "本站编写的示例课程资料",
+    "share": true,
+    "history": [],
+    "version": 2,
+    "published": "2026-12-14T10:18:56.364Z",
+    "stages": [
+      {
+        "id": "stage-1",
+        "period": "示例课时 1",
+        "title": "设计基础入门",
+        "lesson": "选一件常见物品，提取轮廓、几何结构和关键辨识点。轮廓做减法时，每次只改变一个变量。",
+        "source": "本站编写的示例课程资料",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "日常物的形态提炼",
+            "status": "example",
+            "format": "PNG",
+            "outcomeType": "形态提炼过程图",
+            "requirements": "完成一页形态提炼过程图，包含原物观察、三个简化阶段和最终图形。",
+            "steps": "先拍一张正视图，再用黑白剪影比较哪些信息必须保留。",
+            "reference": "小红书：几何图形归纳 · 日常物抽象",
+            "generationNote": "",
+            "source": "本站编写的示例课程资料",
+            "share": true,
+            "canGenerate": false,
+            "due": "",
+            "history": []
+          }
+        ]
+      },
+      {
+        "id": "demo-lesson-2",
+        "period": "示例课时 2",
+        "title": "单形组合",
+        "lesson": "用重复、旋转和缩放组织同一个形。先保留可辨识的轮廓，再处理形与形之间的关系。",
+        "source": "课程工作台演示编写",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "单形组合四格练习",
+            "status": "example",
+            "format": "PNG",
+            "outcomeType": "构图练习图",
+            "requirements": "选一个已提炼的形，做四种组合，展示不同重心与疏密。",
+            "steps": "在同样大小的方格内，每次只改变一种组合方式。",
+            "reference": "单形组合 · 构图疏密",
+            "source": "课程工作台演示编写",
+            "share": true,
+            "canGenerate": false,
+            "history": [],
+            "due": ""
+          }
+        ]
+      },
+      {
+        "id": "demo-lesson-3",
+        "period": "示例课时 3",
+        "title": "注视顺序与留白",
+        "lesson": "读者通常先注意显著的形或反差。留白能划分信息组并强化焦点。",
+        "source": "课程工作台演示编写",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "同一画面的留白对比",
+            "status": "example",
+            "format": "PDF",
+            "outcomeType": "构图对照图",
+            "requirements": "用同一组图形做两版构图，调整留白并标注预期阅读顺序。",
+            "steps": "先把主体缩小到同一尺度，比较主体靠边与居中。",
+            "reference": "留白构图 · 视觉重心",
+            "source": "课程工作台演示编写",
+            "share": true,
+            "canGenerate": false,
+            "history": [],
+            "due": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "composition",
+    "name": "平面构成",
+    "icon": "Grid2X2",
+    "color": "peach",
+    "description": "用点、线、面理解秩序与节奏。",
+    "term": "示例学期",
+    "sample": true,
+    "canGenerate": false,
+    "status": "example",
+    "assignment": "黑白节奏练习",
+    "lesson": "重复建立秩序，渐变改变间隔和大小，对比令局部成为焦点。用缩略图检查整体节奏。",
+    "requirements": "提交三幅黑白构成练习，分别表现重复、渐变和对比，并附一句构成说明。",
+    "format": "PDF",
+    "steps": "先做三张小草图，每张只用一种构成方式。",
+    "reference": "小红书：点线面 · 黑白平面构成",
+    "source": "本站编写的示例课程资料",
+    "share": true,
+    "history": [],
+    "version": 2,
+    "published": "2026-12-14T10:18:56.364Z",
+    "stages": [
+      {
+        "id": "stage-1",
+        "period": "示例课时 1",
+        "title": "平面构成入门",
+        "lesson": "重复建立秩序，渐变改变间隔和大小，对比令局部成为焦点。用缩略图检查整体节奏。",
+        "source": "本站编写的示例课程资料",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "黑白节奏练习",
+            "status": "example",
+            "format": "PDF",
+            "outcomeType": "黑白构成练习",
+            "requirements": "提交三幅黑白构成练习，分别表现重复、渐变和对比，并附一句构成说明。",
+            "steps": "先做三张小草图，每张只用一种构成方式。",
+            "reference": "小红书：点线面 · 黑白平面构成",
+            "generationNote": "",
+            "source": "本站编写的示例课程资料",
+            "share": true,
+            "canGenerate": false,
+            "due": "",
+            "history": []
+          }
+        ]
+      },
+      {
+        "id": "demo-lesson-2",
+        "period": "示例课时 2",
+        "title": "正负形",
+        "lesson": "正形和负形由共享边界构成。两边都有可读轮廓时，视线可以在图底之间切换。",
+        "source": "课程工作台演示编写",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "黑白图底互换",
+            "status": "example",
+            "format": "PNG",
+            "outcomeType": "正负形对照",
+            "requirements": "完成一对黑白构成，用相同边界让两种背景下都能读出主体。",
+            "steps": "先用剪纸做两个互补轮廓，再试着翻转黑白。",
+            "reference": "图底关系 · 正负形设计",
+            "source": "课程工作台演示编写",
+            "share": true,
+            "canGenerate": false,
+            "history": [],
+            "due": ""
+          }
+        ]
+      },
+      {
+        "id": "demo-lesson-3",
+        "period": "示例课时 3",
+        "title": "网格与变异",
+        "lesson": "网格建立重复预期，局部变化由此形成强调。检查变化在缩略图上是否显眼。",
+        "source": "课程工作台演示编写",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "重复单元的局部变异",
+            "status": "example",
+            "format": "PDF",
+            "outcomeType": "网格构成练习",
+            "requirements": "在四乘四网格中重复一个单元，只调整一个位置的大小或方向。",
+            "steps": "先完成全重复版本，再复制一张作为变异对照。",
+            "reference": "网格构成 · 重复与特异",
+            "source": "课程工作台演示编写",
+            "share": true,
+            "canGenerate": false,
+            "history": [],
+            "due": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "color-theory",
+    "name": "色彩构成",
+    "icon": "Palette",
+    "color": "yellow",
+    "description": "通过配色练习建立可复用的色彩判断。",
+    "term": "示例学期",
+    "sample": true,
+    "canGenerate": false,
+    "status": "example",
+    "assignment": "同一构图的两组配色",
+    "lesson": "色相决定颜色倾向，明度关系保持层级，饱和度决定强调程度。先看灰度，再调整颜色。",
+    "requirements": "为同一构图制作冷色和暖色两版，标出主色、辅助色和强调色。",
+    "format": "PNG",
+    "steps": "先选三种颜色并确定主色面积，再把相同构图换成另一组配色。",
+    "reference": "小红书：冷暖配色练习 · 主色辅助色强调色",
+    "source": "本站编写的示例课程资料",
+    "share": true,
+    "history": [],
+    "version": 2,
+    "published": "2026-12-14T10:18:56.364Z",
+    "stages": [
+      {
+        "id": "stage-1",
+        "period": "示例课时 1",
+        "title": "色彩构成入门",
+        "lesson": "色相决定颜色倾向，明度关系保持层级，饱和度决定强调程度。先看灰度，再调整颜色。",
+        "source": "本站编写的示例课程资料",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "同一构图的两组配色",
+            "status": "example",
+            "format": "PNG",
+            "outcomeType": "冷暖配色方案",
+            "requirements": "为同一构图制作冷色和暖色两版，标出主色、辅助色和强调色。",
+            "steps": "先选三种颜色并确定主色面积，再把相同构图换成另一组配色。",
+            "reference": "小红书：冷暖配色练习 · 主色辅助色强调色",
+            "generationNote": "",
+            "source": "本站编写的示例课程资料",
+            "share": true,
+            "canGenerate": false,
+            "due": "",
+            "history": []
+          }
+        ]
+      },
+      {
+        "id": "demo-lesson-2",
+        "period": "示例课时 2",
+        "title": "明度与阅读层级",
+        "lesson": "即使色相接近，明度差也能分出主次。灰度图可以直接检查字和背景的区别。",
+        "source": "课程工作台演示编写",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "高低明度对照",
+            "status": "example",
+            "format": "PNG",
+            "outcomeType": "配色对照图",
+            "requirements": "制作两组明度不同的配色，并附各自的灰度对照。",
+            "steps": "先做黑白灰三档，再把颜色映射到三档。",
+            "reference": "明度阶梯 · 灰度配色",
+            "source": "课程工作台演示编写",
+            "share": true,
+            "canGenerate": false,
+            "history": [],
+            "due": ""
+          }
+        ]
+      },
+      {
+        "id": "demo-lesson-3",
+        "period": "示例课时 3",
+        "title": "配色落地",
+        "lesson": "色彩方案需要在大面积背景与小面积强调位上分别检查，在实际尺寸上观察层级。",
+        "source": "课程工作台演示编写",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "三色应用小样",
+            "status": "example",
+            "format": "PDF",
+            "outcomeType": "配色应用页",
+            "requirements": "将三色方案用到一张活动卡片和另一件同主题物件，标注各色用途。",
+            "steps": "为每个颜色指定背景、正文或强调角色，再做两个小样。",
+            "reference": "三色配色 · 色彩应用板",
+            "source": "课程工作台演示编写",
+            "share": true,
+            "canGenerate": false,
+            "history": [],
+            "due": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "type-design",
+    "name": "字体设计",
+    "icon": "Type",
+    "color": "blue",
+    "description": "观察字形骨架、笔画和视觉间距。",
+    "term": "示例学期",
+    "sample": true,
+    "canGenerate": false,
+    "status": "example",
+    "assignment": "四字标题字设计",
+    "lesson": "先定四个字的骨架和字宽，再统一端点、重心与笔画粗细。用实际标题尺寸检验识读。",
+    "requirements": "提交四字标题字及字形过程对照，附一张放在实际海报里的文字应用示例。",
+    "format": "PDF",
+    "steps": "先写出四个字的骨架，在同一网格上尝试两组重心。",
+    "reference": "小红书：中文标题字设计 · 字体骨架",
+    "source": "本站编写的示例课程资料",
+    "share": true,
+    "history": [],
+    "version": 2,
+    "published": "2026-12-14T10:18:56.364Z",
+    "stages": [
+      {
+        "id": "stage-1",
+        "period": "示例课时 1",
+        "title": "字体设计入门",
+        "lesson": "先定四个字的骨架和字宽，再统一端点、重心与笔画粗细。用实际标题尺寸检验识读。",
+        "source": "本站编写的示例课程资料",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "四字标题字设计",
+            "status": "example",
+            "format": "PDF",
+            "outcomeType": "标题字设计",
+            "requirements": "提交四字标题字及字形过程对照，附一张放在实际海报里的文字应用示例。",
+            "steps": "先写出四个字的骨架，在同一网格上尝试两组重心。",
+            "reference": "小红书：中文标题字设计 · 字体骨架",
+            "generationNote": "",
+            "source": "本站编写的示例课程资料",
+            "share": true,
+            "canGenerate": false,
+            "due": "",
+            "history": []
+          }
+        ]
+      },
+      {
+        "id": "demo-lesson-2",
+        "period": "示例课时 2",
+        "title": "视觉字距",
+        "lesson": "相同的几何间距未必有相同的视觉间距。弧形、斜边和竖边围出的空白需要分别观察。",
+        "source": "课程工作台演示编写",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "标题字距调整",
+            "status": "example",
+            "format": "PDF",
+            "outcomeType": "字距前后对照",
+            "requirements": "排两组四字标题，保留调整前后版本，并圈出三个最明显的变化。",
+            "steps": "先在同一字号下等距排版，再用小尺寸检查空白。",
+            "reference": "中文标题字距 · 视觉间距",
+            "source": "课程工作台演示编写",
+            "share": true,
+            "canGenerate": false,
+            "history": [],
+            "due": ""
+          }
+        ]
+      },
+      {
+        "id": "demo-lesson-3",
+        "period": "示例课时 3",
+        "title": "标题字的场景应用",
+        "lesson": "标志性的笔画在缩小、反白和复杂背景下仍需可辨认。同一字组可用不同布局适应媒介。",
+        "source": "课程工作台演示编写",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "标题字应用小样",
+            "status": "example",
+            "format": "PNG",
+            "outcomeType": "标题应用图",
+            "requirements": "把同一组标题字放进宽幅和窄幅画面，检查阅读顺序并署明尺寸。",
+            "steps": "保持字形，先尝试改变行数和对齐线。",
+            "reference": "标题字体应用 · 识读测试",
+            "source": "课程工作台演示编写",
+            "share": true,
+            "canGenerate": false,
+            "history": [],
+            "due": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "layout-design",
+    "name": "版式设计",
+    "icon": "PanelsTopLeft",
+    "color": "green",
+    "description": "把信息变成有层级、易阅读的版面。",
+    "term": "示例学期",
+    "sample": true,
+    "canGenerate": false,
+    "status": "example",
+    "assignment": "校园活动海报版式",
+    "lesson": "先确定主标题、时间地点和补充说明的层级。通过字号、字重、留白和对齐组织海报，不依赖单纯放大全部文字。",
+    "requirements": "提交一张校园活动海报及两张版式草图。保留活动名、时间、地点和报名方式。",
+    "format": "PDF",
+    "steps": "先用灰色矩形替代图像，排出主标题与时间地点，再加入图像。",
+    "reference": "小红书：海报版式 · 栅格系统 · 信息层级",
+    "source": "本站编写的示例课程资料",
+    "share": true,
+    "history": [],
+    "version": 2,
+    "published": "2026-12-14T10:18:56.364Z",
+    "stages": [
+      {
+        "id": "stage-1",
+        "period": "示例课时 1",
+        "title": "视觉层级",
+        "lesson": "先确定主标题、时间地点和补充说明的层级。通过字号、字重、留白和对齐组织海报，不依赖单纯放大全部文字。",
+        "source": "本站编写的示例课程资料",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "校园活动海报版式",
+            "status": "example",
+            "format": "PDF",
+            "outcomeType": "校园活动海报",
+            "requirements": "提交一张校园活动海报及两张版式草图。保留活动名、时间、地点和报名方式。",
+            "steps": "先用灰色矩形替代图像，排出主标题与时间地点，再加入图像。",
+            "reference": "小红书：海报版式 · 栅格系统 · 信息层级",
+            "generationNote": "",
+            "source": "本站编写的示例课程资料",
+            "share": true,
+            "canGenerate": false,
+            "due": "",
+            "history": []
+          },
+          {
+            "id": "assignment-2",
+            "title": "活动海报的层级标注",
+            "status": "example",
+            "format": "PNG",
+            "outcomeType": "海报层级标注图",
+            "requirements": "截图标记校园活动海报中的主标题、时间地点和补充说明，用三种标记说明优先级。",
+            "steps": "先选择一张草图，再用三个编号圈出阅读顺序。",
+            "reference": "小红书：海报版式 · 栅格系统 · 信息层级",
+            "generationNote": "",
+            "source": "本站编写的示例课程资料",
+            "share": true,
+            "canGenerate": false,
+            "due": "",
+            "history": []
+          }
+        ]
+      },
+      {
+        "id": "stage-2",
+        "period": "示例课时 2",
+        "title": "栅格与留白",
+        "lesson": "用栅格建立对齐关系，用留白区分信息组。比较紧凑与舒展的布局，判断哪种更符合阅读情境。",
+        "source": "本站编写的示例课程资料",
+        "share": true,
+        "assignments": []
+      },
+      {
+        "id": "demo-lesson-3",
+        "period": "示例课时 3",
+        "title": "多版式迭代",
+        "lesson": "对照版式时先固定内容、尺寸与图片。每轮只改变一个排版因素，才能判断变化带来的效果。",
+        "source": "课程工作台演示编写",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "同内容的版式对照",
+            "status": "example",
+            "format": "PDF",
+            "outcomeType": "双版式对照",
+            "requirements": "用同一份活动信息做两版设计，一版优先突出时间地点，一版优先突出主题。附两版信息层级说明。",
+            "steps": "使用同一张图片和同样的文字，先交换主标题与时间的位置。",
+            "reference": "版式迭代 · 双版式对照",
+            "source": "课程工作台演示编写",
+            "share": true,
+            "canGenerate": false,
+            "history": [],
+            "due": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brand-visual",
+    "name": "品牌视觉设计",
+    "icon": "Stamp",
+    "color": "peach",
+    "description": "从品牌主张延伸到一致的视觉应用。",
+    "term": "示例学期",
+    "sample": true,
+    "canGenerate": false,
+    "status": "example",
+    "assignment": "独立书店品牌小案",
+    "lesson": "把品牌关键词落实为字形、颜色、比例和图形规则。用不同尺寸的应用检验一致性。",
+    "requirements": "提交书店标志、两组配色试验，以及书签和门牌两种应用。",
+    "format": "PDF",
+    "steps": "先写出三个品牌关键词，选一个核心关键词画六张小标志草图。",
+    "reference": "小红书：独立书店视觉 · 品牌识别手册",
+    "source": "本站编写的示例课程资料",
+    "share": true,
+    "history": [],
+    "version": 2,
+    "published": "2026-12-14T10:18:56.364Z",
+    "stages": [
+      {
+        "id": "stage-1",
+        "period": "示例课时 1",
+        "title": "品牌视觉设计入门",
+        "lesson": "把品牌关键词落实为字形、颜色、比例和图形规则。用不同尺寸的应用检验一致性。",
+        "source": "本站编写的示例课程资料",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "独立书店品牌小案",
+            "status": "example",
+            "format": "PDF",
+            "outcomeType": "书店品牌设计方案",
+            "requirements": "提交书店标志、两组配色试验，以及书签和门牌两种应用。",
+            "steps": "先写出三个品牌关键词，选一个核心关键词画六张小标志草图。",
+            "reference": "小红书：独立书店视觉 · 品牌识别手册",
+            "generationNote": "",
+            "source": "本站编写的示例课程资料",
+            "share": true,
+            "canGenerate": false,
+            "due": "",
+            "history": []
+          }
+        ]
+      },
+      {
+        "id": "demo-lesson-2",
+        "period": "示例课时 2",
+        "title": "识别元素与规范",
+        "lesson": "标志、色彩和字体要有具体的使用规则。最小尺寸和反白小样能暴露识读问题。",
+        "source": "课程工作台演示编写",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "品牌识别规范一页",
+            "status": "example",
+            "format": "PDF",
+            "outcomeType": "视觉规范页",
+            "requirements": "为书店标志整理标准色、反白版和最小尺寸示例，并标明适用背景。",
+            "steps": "先把标志放在白底、深底和缩小三个测试位置。",
+            "reference": "标志最小尺寸 · 品牌规范页",
+            "source": "课程工作台演示编写",
+            "share": true,
+            "canGenerate": false,
+            "history": [],
+            "due": ""
+          }
+        ]
+      },
+      {
+        "id": "demo-lesson-3",
+        "period": "示例课时 3",
+        "title": "跨媒介应用",
+        "lesson": "比例、阅读距离与材料会改变视觉着重点。统一通过核心图形与用色保持。",
+        "source": "课程工作台演示编写",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "书店品牌两种应用",
+            "status": "example",
+            "format": "PNG",
+            "outcomeType": "品牌应用小样",
+            "requirements": "在店门海报和会员卡两种尺寸中应用同一套识别元素。",
+            "steps": "分别写下两种媒介上读者最先要看到的信息。",
+            "reference": "品牌视觉延展 · 应用样机",
+            "source": "课程工作台演示编写",
+            "share": true,
+            "canGenerate": false,
+            "history": [],
+            "due": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "photography",
+    "name": "摄影基础",
+    "icon": "Camera",
+    "color": "lilac",
+    "description": "用光线、曝光和景深控制画面重点。",
+    "term": "示例学期",
+    "sample": true,
+    "canGenerate": false,
+    "status": "example",
+    "assignment": "同一场景的三种景深",
+    "lesson": "光圈、焦距和距离影响景深。同一场景先固定机位和对焦点，通过调整光圈比较背景的清晰范围。",
+    "requirements": "提交同一场景的三张照片，记录每张的光圈、快门、ISO 和拍摄观察。",
+    "format": "JPEG",
+    "steps": "选一个有前中后景的场景，固定相机，手机可尝试近距离与人像模式对照。",
+    "reference": "小红书：光圈景深对比 · 定机位摄影练习",
+    "source": "本站编写的示例课程资料",
+    "share": true,
+    "history": [],
+    "version": 2,
+    "published": "2026-12-14T10:18:56.364Z",
+    "stages": [
+      {
+        "id": "stage-1",
+        "period": "示例课时 1",
+        "title": "摄影基础入门",
+        "lesson": "光圈、焦距和距离影响景深。同一场景先固定机位和对焦点，通过调整光圈比较背景的清晰范围。",
+        "source": "本站编写的示例课程资料",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "同一场景的三种景深",
+            "status": "example",
+            "format": "JPEG",
+            "outcomeType": "景深对照照片",
+            "requirements": "提交同一场景的三张照片，记录每张的光圈、快门、ISO 和拍摄观察。",
+            "steps": "选一个有前中后景的场景，固定相机，手机可尝试近距离与人像模式对照。",
+            "reference": "小红书：光圈景深对比 · 定机位摄影练习",
+            "generationNote": "",
+            "source": "本站编写的示例课程资料",
+            "share": true,
+            "canGenerate": false,
+            "due": "",
+            "history": []
+          }
+        ]
+      },
+      {
+        "id": "demo-lesson-2",
+        "period": "示例课时 2",
+        "title": "自然光与方向",
+        "lesson": "顺光、侧光和逆光改变阴影与质感。保持机位和相机设置时更容易比较光线。",
+        "source": "课程工作台演示编写",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "同一物品的三种光向",
+            "status": "example",
+            "format": "JPEG",
+            "outcomeType": "光线对比照片",
+            "requirements": "用同一物品拍摄顺光、侧光和逆光各一张，标明光源位置。",
+            "steps": "在窗边固定相机，转动主体或调整位置来改变光向。",
+            "reference": "窗光摄影 · 顺光侧光逆光",
+            "source": "课程工作台演示编写",
+            "share": true,
+            "canGenerate": false,
+            "history": [],
+            "due": ""
+          }
+        ]
+      },
+      {
+        "id": "demo-lesson-3",
+        "period": "示例课时 3",
+        "title": "影像叙事",
+        "lesson": "建立镜头交代地点，中景交代动作，细节画面交代线索。检查图片之间是否有可读联系。",
+        "source": "课程工作台演示编写",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "三张照片讲一件小事",
+            "status": "example",
+            "format": "PDF",
+            "outcomeType": "照片故事板",
+            "requirements": "选一个日常事件，提交按阅读顺序排列的三张照片，并附简短说明。",
+            "steps": "先写一句事件，用远、中、近三个位置各拍一张候选。",
+            "reference": "摄影组照 · 三张照片叙事",
+            "source": "课程工作台演示编写",
+            "share": true,
+            "canGenerate": false,
+            "history": [],
+            "due": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "interaction",
+    "name": "交互设计基础",
+    "icon": "MousePointer2",
+    "color": "blue",
+    "description": "从用户任务出发，画清楚操作流程。",
+    "term": "示例学期",
+    "sample": true,
+    "canGenerate": false,
+    "status": "example",
+    "assignment": "校园借伞流程原型",
+    "lesson": "从用户目标倒推必要页面。为借到伞、暂时无伞和扫描失败分别设计明确反馈。",
+    "requirements": "提交一张任务流程图和三至五张低保真界面，覆盖借伞与归还路径。",
+    "format": "PDF",
+    "steps": "从学生带伞出门这个目标倒推，写下借伞每一步，再画页面。",
+    "reference": "小红书：交互任务流程 · 低保真原型",
+    "source": "本站编写的示例课程资料",
+    "share": true,
+    "history": [],
+    "version": 2,
+    "published": "2026-12-14T10:18:56.364Z",
+    "stages": [
+      {
+        "id": "stage-1",
+        "period": "示例课时 1",
+        "title": "交互设计基础入门",
+        "lesson": "从用户目标倒推必要页面。为借到伞、暂时无伞和扫描失败分别设计明确反馈。",
+        "source": "本站编写的示例课程资料",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "校园借伞流程原型",
+            "status": "example",
+            "format": "PDF",
+            "outcomeType": "交互流程与低保真原型",
+            "requirements": "提交一张任务流程图和三至五张低保真界面，覆盖借伞与归还路径。",
+            "steps": "从学生带伞出门这个目标倒推，写下借伞每一步，再画页面。",
+            "reference": "小红书：交互任务流程 · 低保真原型",
+            "generationNote": "",
+            "source": "本站编写的示例课程资料",
+            "share": true,
+            "canGenerate": false,
+            "due": "",
+            "history": []
+          }
+        ]
+      },
+      {
+        "id": "demo-lesson-2",
+        "period": "示例课时 2",
+        "title": "状态与错误反馈",
+        "lesson": "用户需要知道操作进展与下一步。错误状态提供具体恢复动作能减少重复尝试。",
+        "source": "课程工作台演示编写",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "借伞流程的三种状态",
+            "status": "example",
+            "format": "PDF",
+            "outcomeType": "状态界面稿",
+            "requirements": "画出加载中、暂无雨伞和扫描失败三种状态，每张标明用户下一步。",
+            "steps": "从流程图找可能中断的节点，逐一写出恢复动作。",
+            "reference": "交互状态 · 错误信息设计",
+            "source": "课程工作台演示编写",
+            "share": true,
+            "canGenerate": false,
+            "history": [],
+            "due": ""
+          }
+        ]
+      },
+      {
+        "id": "demo-lesson-3",
+        "period": "示例课时 3",
+        "title": "低保真可用性检查",
+        "lesson": "让观察者按真实任务完成原型，从停顿、返回和误触中定位需要改进的地方。",
+        "source": "课程工作台演示编写",
+        "share": true,
+        "assignments": [
+          {
+            "id": "assignment-1",
+            "title": "一次借伞原型试用记录",
+            "status": "example",
+            "format": "PDF",
+            "outcomeType": "测试记录与改版说明",
+            "requirements": "邀请一人试用借伞原型，记录一个卡点、发生原因和对应改法。",
+            "steps": "只告诉对方任务目标，先观察操作，再问他为什么在某处停住。",
+            "reference": "低保真原型 · 走查记录",
+            "source": "课程工作台演示编写",
+            "share": true,
+            "canGenerate": false,
+            "history": [],
+            "due": ""
+          }
+        ]
+      }
+    ]
+  }
+]

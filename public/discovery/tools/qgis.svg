@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 36" height="36" color="#737373" role="img" aria-label="QGIS">
+  <g>
+
+        <path fill="currentColor" fill-rule="evenodd" d="M14 7.5a10 10 0 1 0 5.3 18.47l-2.6-2.6A6.35 6.35 0 1 1 20.35 17.5c0 .9-.19 1.76-.53 2.54l2.7 2.7A10 10 0 0 0 14 7.5Z"/>
+        <path fill="currentColor" d="M13.5 16.5 24.5 27.5h-4.8L11.8 19.6l1.7-3.1Z"/>
+        <path fill="currentColor" opacity="0.7" d="M13.2 14.5 18.5 16.2 15 19.7Z"/>
+  </g>
+  <text x="33" y="24.2" fill="currentColor" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.02em">QGIS</text>
+</svg>

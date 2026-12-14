@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 107 36" height="36" color="#737373" role="img" aria-label="3ds Max">
+  <g>
+
+        <path fill="currentColor" d="M6.5 8.5 19.5 6.5 24 12.2 15.8 16.5 24.5 20.8 19.2 28.5 6 26.2 10.5 21.8 17.5 23.2 19.2 20.6 10.2 17.5 10.2 14.8 18.8 11.4 17.2 9.8 9.8 11.2Z"/>
+        <path fill="currentColor" opacity="0.55" d="M19.5 6.5 24 12.2 15.8 16.5 18.8 11.4Z"/>
+  </g>
+  <text x="33" y="24.2" fill="currentColor" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.02em">3ds Max</text>
+</svg>

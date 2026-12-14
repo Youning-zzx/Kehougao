@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 93 36" height="36" color="#737373" role="img" aria-label="Cursor">
+  <g>
+
+        <path fill="currentColor" opacity="0.45" d="M14 6.5 23.5 12v11L14 28.5 4.5 23V12Z"/>
+        <path fill="currentColor" d="M14 6.5 23.5 12 14 17.5 4.5 12Z"/>
+        <path fill="currentColor" opacity="0.78" d="M23.5 12v11L14 28.5V17.5Z"/>
+        <path fill="#ffffff" d="M14 11.2 18.8 14 14 23.2 9.2 14Z" opacity="0.9"/>
+  </g>
+  <text x="32" y="24.2" fill="currentColor" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.02em">Cursor</text>
+</svg>

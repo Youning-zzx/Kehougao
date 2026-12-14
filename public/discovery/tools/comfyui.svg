@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 36" height="36" color="#737373" role="img" aria-label="ComfyUI">
+  <g>
+
+        <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M9.5 12.5C13.5 12.5 14 18 18.5 18"/>
+          <path d="M9.5 23.5C13.5 23.5 14 18 18.5 18"/>
+        </g>
+        <rect fill="currentColor" x="3.5" y="9" width="6.5" height="6.5" rx="1.8"/>
+        <rect fill="currentColor" x="3.5" y="20.5" width="6.5" height="6.5" rx="1.8"/>
+        <rect fill="currentColor" x="18" y="14.5" width="7" height="7" rx="2"/>
+  </g>
+  <text x="33" y="24.2" fill="currentColor" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.02em">ComfyUI</text>
+</svg>

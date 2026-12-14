@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 85 36" height="36" color="#737373" role="img" aria-label="Rhino">
+  <g>
+
+        <defs>
+          <mask id="mask-rhino">
+            <path fill="white" d="M4 25.5 5.4 16.2 10.8 11.2 16.8 10.4 19.8 12.2 22.8 6.8 24.2 13.5 26.8 15.2 25.8 19.6 21.8 21.8 18.2 20.2 16 25.5 12.4 25.5 11.2 21.6 7.8 25.5Z"/>
+            <circle cx="17.8" cy="14.5" r="1.15" fill="black"/>
+          </mask>
+        </defs>
+        <rect x="3" y="6" width="25" height="21" fill="currentColor" mask="url(#mask-rhino)"/>
+  </g>
+  <text x="33" y="24.2" fill="currentColor" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.02em">Rhino</text>
+</svg>

@@ -1,0 +1,26 @@
+node_modules/
+.next/
+.local-data/
+.env*
+!.env.example
+.DS_Store
+dist/
+design/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+# Unused visual references from the prototype.
+public/discovery/a24.webp
+public/discovery/aesop.webp
+public/discovery/apple.webp
+public/discovery/bandit.webp
+public/discovery/chanel.webp
+public/discovery/highsnobiety.webp
+public/discovery/interaction.webp
+public/discovery/loewe.webp
+public/discovery/moma.webp
+public/discovery/nike.webp
+public/discovery/on.webp
+public/discovery/pentagram.webp
+public/discovery/spotify.webp
+public/course-cover.jpg
